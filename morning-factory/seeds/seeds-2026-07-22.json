@@ -1,0 +1,115 @@
+[
+  {
+    "title": "What to Do When the First Week of School Is Hard",
+    "description": "She cried at drop-off every morning the first week. By Friday I was exhausted and second-guessing everything. Then her teacher pulled me aside: 'She's wonderful in the classroom. She just misses you.' What to do — and what not to do — when a child is struggling through the early days.",
+    "source": "morning_factory",
+    "pitchedBy": "morning_factory_agent",
+    "purpose": "organic_seo",
+    "contentPillar": "belonging",
+    "targetFormats": ["blog", "pin"],
+    "targetKeywords": [
+      "first week of school hard for child",
+      "child struggling first week of school",
+      "child crying at school drop off",
+      "first week of school adjustment",
+      "school is hard for my child what to do"
+    ],
+    "reasoning": "Searches spike exactly when school starts and remain high through week 3. Very high Pinterest save rate. Reframes struggle as belonging behavior, not failure. Practical help for parents who need it right now. Publish Aug 5-10.",
+    "season": "back-to-school",
+    "urgency": "publish-aug-5-10"
+  },
+  {
+    "title": "How Long Does It Take a Child to Adjust to a New School Year?",
+    "description": "By week 3, she had stopped crying at drop-off. By week 5, she had a best friend and a favorite table. The research is actually specific: most children reach social equilibrium in a new environment within 4-6 weeks. The parent who stays steady in those weeks is doing the most important work.",
+    "source": "morning_factory",
+    "pitchedBy": "morning_factory_agent",
+    "purpose": "aeo_citation",
+    "contentPillar": "belonging",
+    "targetFormats": ["blog"],
+    "targetKeywords": [
+      "how long does it take child to adjust to new school year",
+      "school adjustment period children",
+      "how long school transition takes",
+      "child settling into new school",
+      "when will my child stop crying at school"
+    ],
+    "reasoning": "High AI citation / featured snippet potential. Parents ask this question in weeks 2-3 when they're most worried. Direct, answerable format. Publish Aug 5-10.",
+    "season": "back-to-school",
+    "urgency": "publish-aug-5-10"
+  },
+  {
+    "title": "The Child Who Won't Tell You About Their Day",
+    "description": "Every day: 'How was school?' Every day: 'Fine.' I used to push. Ask more questions. Get frustrated. Then a therapist said something that changed everything: children don't share experiences in response to questions. They share when they feel safe enough to volunteer them. The switch from asking to being available changed everything.",
+    "source": "morning_factory",
+    "pitchedBy": "morning_factory_agent",
+    "purpose": "engagement",
+    "contentPillar": "belonging",
+    "targetFormats": ["blog", "caption_ig", "tweet"],
+    "targetKeywords": [
+      "child won't talk about school",
+      "how to get child to open up about school",
+      "kid says fine when asked about school",
+      "how was school fine child",
+      "getting kids to share about their day"
+    ],
+    "reasoning": "Universal parenting frustration with extremely high engagement potential. Counter-intuitive answer (stop asking, start being available) is very shareable. Strong AEO potential. Publish when school starts.",
+    "season": "back-to-school",
+    "urgency": "publish-aug-5-10"
+  },
+  {
+    "title": "What Your Child's Face Tells You at Pickup",
+    "description": "I've been doing pickup for four years. I've learned to read the face she makes when she spots my car. There's the face that means today was a lot. The face that means something happened she hasn't told me yet. The face that means she's so tired she won't speak for twenty minutes. Pickup is a diagnostic, not a greeting.",
+    "source": "morning_factory",
+    "pitchedBy": "morning_factory_agent",
+    "purpose": "engagement",
+    "contentPillar": "belonging",
+    "targetFormats": ["caption_ig", "blog", "tweet"],
+    "targetKeywords": [
+      "school pickup child emotions",
+      "what child needs at pickup after school",
+      "reading your child after school",
+      "after school pickup routine"
+    ],
+    "reasoning": "Highly relatable for every pickup parent. Visual, specific, shareable. Pairs well with 'child who won't tell you' seed. Strong Instagram and TikTok potential.",
+    "season": "back-to-school",
+    "urgency": "publish-aug-5-15"
+  },
+  {
+    "title": "How to Help Your Child When They Say They Hate School",
+    "description": "Week two. 'I hate school.' My stomach dropped. Is this the teacher? Is she being left out? Is this the start of something we can't fix? Here's what I've learned: 'I hate school' is almost never about school. It's about something much smaller and much more specific — and it almost always has a name.",
+    "source": "morning_factory",
+    "pitchedBy": "morning_factory_agent",
+    "purpose": "organic_seo",
+    "contentPillar": "belonging",
+    "targetFormats": ["blog", "pin"],
+    "targetKeywords": [
+      "child says they hate school",
+      "my child hates school what do i do",
+      "kid refusing to go to school",
+      "child doesn't want to go to school",
+      "school refusal child emotional"
+    ],
+    "reasoning": "High search volume in weeks 2-4 of the school year. Very anxiety-producing for parents. Reframe: 'I hate school' is an identity expression, not a school problem. Practical and calming. Publish Aug 12-15.",
+    "season": "back-to-school",
+    "urgency": "publish-aug-12-15"
+  },
+  {
+    "title": "The Night Routine That Changes How School Mornings Feel",
+    "description": "We kept fixing the mornings. The night before is where the mornings were actually breaking. The school morning is set by what happens the night before — not in logistics, but in belonging. What we say before sleep becomes what they carry in when they wake up.",
+    "source": "morning_factory",
+    "pitchedBy": "morning_factory_agent",
+    "purpose": "organic_seo",
+    "contentPillar": "identity",
+    "targetFormats": ["blog", "pin"],
+    "targetKeywords": [
+      "night routine for school kids",
+      "school night routine children",
+      "bedtime routine school age kids",
+      "how to make school mornings easier",
+      "school morning routine starts the night before"
+    ],
+    "reasoning": "Practical but identity-angled. Very high Pinterest save rate. Natural companion to the morning routines article. Counter-intuitive angle ('fix the night, fix the morning') is shareable. Publish Aug 1-5.",
+    "season": "back-to-school",
+    "urgency": "publish-aug-1-5"
+  }
+]
