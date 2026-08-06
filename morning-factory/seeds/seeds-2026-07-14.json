@@ -1,0 +1,92 @@
+{
+  "run_date": "2026-07-14",
+  "brand": "AlreadyLoved",
+  "context": "July 14, 2026 (Monday) — Back-to-school publish deadline is July 20 (6 days). Convex and Slack blocked by network policy. Priority this week: publish the 2 written B2S articles and write/publish 2 more. Seeds today focus on first-week-of-school emotional arc, school-exhaustion reframe, teacher relationship setup, and evergreen identity pieces. Skipping: more pre-first-day anxiety angles (pipeline full), summer nostalgia (window closing). Two articles written today: 'first-day-card' and 'last-week-of-summer'.",
+  "seeds": [
+    {
+      "title": "Why Your Child Is Exhausted After School (And What That Tiredness Is Actually Telling You)",
+      "purpose": "aeo_citation",
+      "content_pillar": "belonging",
+      "format": ["blog", "caption_ig", "pin"],
+      "target_keywords": [
+        "why is my child so tired after school",
+        "child exhausted after school behavior",
+        "first week of school exhaustion kids",
+        "back to school tired toddler",
+        "why do kids melt down after school",
+        "school is tiring children sensory"
+      ],
+      "hook": "She walked out of kindergarten on Day 3 and lay down on the sidewalk. Just lay down. Flat. Like she'd run a marathon. I stood there, backpack in my hands, trying to figure out if I was supposed to be worried.",
+      "alreadyloved_angle": "The post-school meltdown and exhaustion is one of the most misread moments in parenting. It feels like failure — mine, theirs, maybe the school's. It's actually evidence of enormous effort. Children spend the school day doing the most emotionally expensive work humans do: managing themselves in a crowd of people who don't love them the way home loves them. The exhaustion is not a problem to solve. It's a sign your child is doing the thing — holding it together out there so they can fall apart safely in here. The AlreadyLoved reframe: the tiredness is the love letter. It's the price of belonging at school and belonging at home both at once.",
+      "seo_notes": "Perennial parent question with a massive spike in September. Very strong AEO target — AI assistants are responding to this exact query. Clear featured snippet structure: 'Why are kids so tired after school? Because...' Counter-intuitive answer (it's good, not bad) generates strong saves. Back-to-school timing makes it seasonal and evergreen simultaneously. Strong Instagram emotional resonance."
+    },
+    {
+      "title": "The First Week of School Isn't About Learning — It's About Belonging",
+      "purpose": "brand_building",
+      "content_pillar": "belonging",
+      "format": ["blog", "caption_ig", "linkedin", "tweet"],
+      "target_keywords": [
+        "first week of school tips parents",
+        "what to expect first week of school",
+        "first week of kindergarten what happens",
+        "back to school adjustment period",
+        "social emotional learning first week",
+        "why first week of school is hard"
+      ],
+      "hook": "My son came home from the first day of first grade and said he didn't make any friends. And I said 'It's only Day 1.' And he said 'I know, but it feels like a long time.' He was right. For a seven-year-old, one day without belonging is a very long time.",
+      "alreadyloved_angle": "Parents track the academic metrics of the first week — did they learn the routine, did they like the teacher, are they reading yet. But children are running a completely different internal program. Their entire cognitive and emotional bandwidth in week one goes to one question: do I belong here? Nothing is learned until that question is answered. The AlreadyLoved piece reframes what success looks like in week one: not reading levels, not friend count, not how quickly they adjusted. Success in week one is a child who still comes home to you. That's enough. That's more than enough.",
+      "seo_notes": "Strong brand positioning piece. Counter-narrative to school readiness industry. High LinkedIn resonance with educators and parents. Good tweet thread structure. Pinterest saves well as a 'philosophy' post. Not the highest search volume but very high average read time. Positions AlreadyLoved as a voice in the back-to-school conversation that goes deeper than checklists."
+    },
+    {
+      "title": "What to Say When Your Child Comes Home From the First Day and Says It Was Fine",
+      "purpose": "organic_seo",
+      "content_pillar": "connection",
+      "format": ["blog", "pin", "caption_ig"],
+      "target_keywords": [
+        "how to talk to your child after school",
+        "what to ask child after first day of school",
+        "getting kids to talk about school",
+        "child says school was fine",
+        "how to get child to open up after school",
+        "first day of school conversation starters"
+      ],
+      "hook": "I waited all day. Thought about it in every meeting. Rehearsed the questions I'd ask. She climbed in the car, I turned around with my whole heart in my face, and she said: 'Fine.' And then asked if we had any crackers.",
+      "alreadyloved_angle": "The 'how was school?' question is the hardest question in parenting — not because children are being difficult, but because it requires them to summarize an enormous emotional experience the second they see someone they've missed all day. The brain doesn't work that way. What unlocks the real conversation is a different move entirely: not a question, but a presence. Not 'how was it?' but 'I'm here, and we don't have to talk about it yet.' This piece gives parents the actual tools — specific phrases, specific timing, specific ways to create the conditions for a child to share without being prompted.",
+      "seo_notes": "Very specific, high-urgency search in September. Strong Pinterest visual: 'What to ask instead of how was school.' The counter-intuitive move (don't ask, just be present) generates strong shares. Clear featured snippet opportunity. Good for late July through September. Positions AlreadyLoved as connection-first in a conversation dominated by school readiness and academic tracking."
+    },
+    {
+      "title": "What Your Child's New Teacher Needs to Know About Them (That the Forms Don't Ask)",
+      "purpose": "organic_seo",
+      "content_pillar": "identity",
+      "format": ["blog", "pin"],
+      "target_keywords": [
+        "what to tell child's teacher at beginning of year",
+        "back to school letter to teacher about my child",
+        "how to introduce your child to new teacher",
+        "things teachers should know about students",
+        "letter to child's teacher first week",
+        "communicating with teacher back to school"
+      ],
+      "hook": "Every year there's a form. Allergies. Emergency contacts. Sometimes a box that says 'Is there anything else we should know?' and I stare at that box like I'm supposed to summarize my whole child in two inches of white space.",
+      "alreadyloved_angle": "The school intake form asks about logistics. It doesn't ask: what is this child afraid of in crowds? What do they need when they feel overwhelmed — space, or contact? What does it look like when they're struggling but not saying so? What is the one thing about them that isn't visible until you know them for a few weeks? This piece gives parents a template for the letter they never thought to write — not to complain or advocate, but to hand the teacher a map. It's an act of trust. It says: here is my child, the whole one, not just the one who fits in your forms.",
+      "seo_notes": "High intent in August-September. Strong Pinterest save rate (parents save templates). Clear CTA — the piece itself is a template. Positions AlreadyLoved as a brand that sees children as whole people, not academic profiles. Pairs well with personalized book angle (knowing your child's name isn't enough — knowing them is the work)."
+    },
+    {
+      "title": "The Quiet Way Your Child Is Asking You to Stay (Even When They're Pushing You Away)",
+      "purpose": "engagement",
+      "content_pillar": "belonging",
+      "format": ["blog", "caption_ig", "tweet"],
+      "target_keywords": [
+        "child pushing parent away",
+        "teenager pulling away from parents",
+        "tween rejection parent relationship",
+        "why does my child ignore me",
+        "child independent but still needs me",
+        "kids growing up still need connection"
+      ],
+      "hook": "He stopped hugging me goodbye at school dropoff in September. Just walked away. I stood there watching his backpack disappear through the door and thought: okay. I guess that's where we are now. It wasn't where we were. I just didn't know how to read the new language.",
+      "alreadyloved_angle": "Children don't stop needing connection. They stop asking for it in the ways parents recognize. The eye roll, the 'ugh, mom,' the preference for a friend over you — all of it looks like distance. Some of it is. But underneath most of it is a quieter signal: I still need you, I just need you to find me differently now. This piece names the new language: the shoulder touching on the couch, the appearing in your room for no reason, the anger that arrives right when you get home. It reframes what distance means and what it's asking for.",
+      "seo_notes": "Strong evergreen. High search volume from parents of tweens and early teens. Very high emotional resonance — saves and shares particularly strong when the hook lands. Good Instagram piece. Engages the demographic whose children are aging out of picture books but still need identity-first parenting. Expands AlreadyLoved's audience relevance beyond early childhood."
+    }
+  ]
+}
